@@ -4,13 +4,14 @@
   "description": "",
   "main": "server.js",
   "scripts": {
-     "start": "nodemon server.js"
+    "start": "nodemon server.js"
   },
   "author": "Trung Nguyen",
   "license": "ISC",
   "dependencies": {
     "cors": "^2.8.5",
-    "express": "^5.1.0"
+    "express": "^5.1.0",
+    "mongodb": "^6.20.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.38.0",
